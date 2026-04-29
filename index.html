@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FootBall Shop - تيشيرتات CRB و MCA الأصلية</title>
+    <meta name="description"
+        content="تسوق أفضل قمصان كرة القدم لأندية شباب بلوزداد (CRB) ومولودية الجزائر (MCA). جودة عالية، تصاميم مميزة وتوصيل سريع لجميع الولايات.">
+    <meta name="keywords" content="CRB, MCA, قمصان رياضية, تيشيرت, الجزائر, كرة القدم, شباب بلوزداد, مولودية الجزائر">
+    <meta property="og:title" content="FootBall Shop - تيشيرتات CRB و MCA الأصلية">
+    <meta property="og:description"
+        content="تسوق أفضل قمصان كرة القدم لأندية شباب بلوزداد (CRB) ومولودية الجزائر (MCA).">
+    <meta property="og:type" content="website">
+    <!-- Include Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Web3Forms: pas besoin de SDK, on utilise fetch() -->
+</head>
+
+<body class="theme-crb" id="app-body">
+    <!-- Overlay for transition -->
+    <div class="bg-overlay" id="bg-overlay"></div>
+
+    <header class="glass-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="IMG/image.png" alt="FootBall Shop" id="nav-logo">
+                <span></span>
+            </div>
+            <!-- Hamburger menu button -->
+            <button class="menu-toggle" id="mobile-menu" aria-label="فتح القائمة">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul class="nav-links" id="nav-menu">
+                    <li><a href="#" class="active" id="link-accueil">الرئيسية</a></li>
+                    <li><a href="#" id="link-contact">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="limited-stock-ticker" role="status" aria-live="polite">
+        <span class="ticker-badge">
+            <i class="fas fa-bolt" aria-hidden="true"></i>
+            عرض خاص
+        </span>
+        <div class="ticker-track">
+            <span>كميات محدودة • التوصيل سريع • اطلب الآن قبل نفاد المخزون • كميات محدودة • </span>
+            <span aria-hidden="true">كميات محدودة • التوصيل سريع • اطلب الآن قبل نفاد المخزون • كميات محدودة • </span>
+        </div>
+    </div>
+
+    <main class="main-container">
+        <!-- Accueil Section -->
+        <section id="accueil-section" class="page-section active-section fade-in">
+            <div class="product-showcase">
+
+                <div class="product-gallery glass-panel">
+                    <div class="dtf-toggle-container">
+                        <div class="dtf-toggle">
+                            <input type="radio" id="dtf-1" name="dtf" value="normal" checked>
+                            <label for="dtf-1">الخيار 1</label>
+                            <input type="radio" id="dtf-2" name="dtf" value="dtf">
+                            <label for="dtf-2">الخيار 2 (DTF)</label>
+                        </div>
+                    </div>
+                    <div class="main-image-container">
+                        <img src="IMG/crb%20face%20.png" alt="CRB T-Shirt" id="main-product-image" class="zoom-effect">
+                    </div>
+                    <div class="thumbnail-selector">
+                        <button class="thumb-btn active" data-theme="crb" data-front-img="IMG/crb%20face%20.png"
+                            data-back-img="IMG/crb%20dhar%20.png" data-front-dtf="IMG/crb%20face%20dtf.png"
+                            data-back-dtf="IMG/crb%20dhar%20.png">
+                            <span class="color-swatch crb-swatch"></span>
+                            <span>CRB (أحمر)</span>
+                        </button>
+                        <button class="thumb-btn" data-theme="mca" data-front-img="IMG/mca%20face.png"
+                            data-back-img="IMG/mca%20dhar%20.png" data-front-dtf="IMG/mca%20face.png"
+                            data-back-dtf="IMG/mca%20dhar%20dtf.png">
+                            <span class="color-swatch mca-swatch"></span>
+                            <span>MCA (أخضر)</span>
+                        </button>
+                    </div>
+                    <div class="view-toggle-container">
+                        <button class="rotate-btn" id="rotate-view-btn" type="button">
+                            <i class="fas fa-rotate"></i>
+                            عرض الخلف
+                        </button>
+                    </div>
+
+                    <div class="product-info-text">
+                        <h1 id="product-title">تيشيرت CRB فاخر</h1>
+                        <p class="price">3500.00 DZD</p>
+                    </div>
+                </div>
+
+                <div class="order-form-container glass-panel">
+                    <h2>إتمام الطلب</h2>
+                    <form id="order-form">
+                        <!-- Web3Forms Access Key (remplacez par votre clé) -->
+                        <input type="hidden" name="access_key" id="w3f-access-key"
+                            value="1b7e3c08-ae0c-4a2d-bae8-5ebe5f105c23">
+                        <input type="hidden" name="subject" value="🛒 Nouvelle commande - Football Shop">
+                        <input type="hidden" name="from_name" value="Football Shop CRB/MCA">
+                        <div class="form-group">
+                            <label>اختر النسخة</label>
+                            <div class="input-icon">
+                                <i class="fas fa-tshirt"></i>
+                                <select id="variant-select" disabled>
+                                    <option value="CRB">CRB (أحمر)</option>
+                                    <option value="MCA">MCA (أخضر)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>المقاس *</label>
+                            <div class="input-icon">
+                                <i class="fas fa-tag"></i>
+                                <select id="size-select" required>
+                                    <option value="" disabled selected>اختر المقاس</option>
+                                    <option value="S">S - صغير</option>
+                                    <option value="M">M - متوسط</option>
+                                    <option value="L">L - كبير</option>
+                                    <option value="XL">XL - كبير جدا</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>الاسم الكامل *</label>
+                            <div class="input-icon">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="customer-name" placeholder="ادخل الاسم الكامل" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>رقم الهاتف *</label>
+                            <div class="input-icon">
+                                <i class="fas fa-phone"></i>
+                                <input type="tel" id="customer-phone" placeholder="مثال: 0555..." required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>الولاية *</label>
+                            <div class="input-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <select id="wilaya-select" required>
+                                    <option value="">اختر ولايتك</option>
+                                    <!-- Populated by JS -->
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>البلدية *</label>
+                            <div class="input-icon">
+                                <i class="fas fa-building"></i>
+                                <input type="text" id="customer-commune" placeholder="ادخل البلدية" required>
+                            </div>
+                        </div>
+
+                        <div class="order-summary">
+                            <div class="summary-line">
+                                <span><i class="fas fa-shopping-cart"></i> المجموع الفرعي</span>
+                                <span id="subtotal-price">3500.00 DZD</span>
+                            </div>
+                            <div class="summary-line">
+                                <span><i class="fas fa-truck"></i> التوصيل</span>
+                                <span id="delivery-price">---</span>
+                            </div>
+                            <div class="summary-line total-line">
+                                <span><i class="fas fa-calculator"></i> المجموع</span>
+                                <span class="total-price" id="total-price">3500.00 DZD</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="submit-btn" id="submit-order-btn">
+                            <i class="fas fa-lock"></i> تأكيد الطلب
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact-section" class="page-section hidden-section">
+            <div class="contact-container glass-panel fade-in">
+                <h2>ابق على تواصل</h2>
+                <p>تابعنا على منصات التواصل الاجتماعي لاكتشاف جديدنا.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" class="social-btn instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>انستغرام</span>
+                    </a>
+                    <a href="https://wa.me/+213 542 27 23 10" target="_blank" class="social-btn whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>واتساب</span>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" class="social-btn facebook">
+                        <i class="fab fa-facebook-f"></i>
+                        <span>فيسبوك</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Toast Notification -->
+        <div id="toast-notification" class="toast" role="alert" aria-live="polite"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
